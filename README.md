@@ -21,7 +21,7 @@ Solo founder and full-stack engineer based in Toronto. I build AI-powered produc
 
 ## Tech Stack
 
-**Languages:** TypeScript, JavaScript\
+**Languages:** TypeScript, JavaScript, Python, Java, SQL, C\
 **Frontend:** React, Next.js (App Router), Tailwind CSS\
 **Backend:** Node.js, Hono, Vercel Serverless, Firebase\
 **AI:** Google Gemini, Anthropic Claude API\
