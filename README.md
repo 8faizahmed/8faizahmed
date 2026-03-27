@@ -1,6 +1,6 @@
 # Hey, I'm Faiz
 
-Solo founder and full-stack engineer based in Toronto. I build AI-powered products end-to-end — from idea to architecture to shipped product. I care about clean UI, fast performance, and tools that actually solve problems.
+Solo founder and full-stack engineer based in Toronto. I build AI-powered products end-to-end, from idea to architecture to shipped product. I care about clean UI, fast performance, and tools that actually solve problems.
 
 ## What I'm Building
 
@@ -10,7 +10,7 @@ Solo founder and full-stack engineer based in Toronto. I build AI-powered produc
 `Next.js` `TypeScript` `React 19` `Firebase` `Google Gemini AI` `Tailwind CSS` `Vercel` `Upstash Redis`
 
 ### [claudepool](https://github.com/8faizahmed/claudepool)
-**Share one Claude API key across your team.** Drop-in proxy with per-user keys, request queuing, rate limits, and token tracking. Zero external dependencies — just Hono + SQLite.
+**Share one Claude API key across your team.** Drop-in proxy with per-user keys, request queuing, rate limits, and token tracking. Zero external dependencies - just Hono + SQLite.
 
 `TypeScript` `Hono` `SQLite` `Docker`
 
